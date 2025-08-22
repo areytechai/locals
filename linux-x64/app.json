@@ -1,0 +1,25 @@
+//{
+//  "Ollama": {
+//    "BaseUrl": "http://localhost:11434",
+//    "Model": "gemma3:4b"
+//  },
+//  "Tavily": {
+//    "ApiKey": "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",
+//    "MaxResults": 5
+//  }
+//}
+
+
+{
+  "Ollama": {
+    "BaseUrl": "http://localhost:11434",
+    "Model": "nomic-embed-text"
+  },
+  "Brave": {
+    "ApiKey": "BSAd6uHn_k_qUnnwM0NfmL-uiXHleWJ",
+    "Count": 5,
+    "Country": "tr",
+    "UiLang": "tr-TR",
+    "SafeSearch": "moderate"
+  }
+}
